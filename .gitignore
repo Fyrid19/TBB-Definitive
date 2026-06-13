@@ -1,7 +1,3 @@
-# Content
-content/ignore_*/*
-content/avas_evil_secrets/*
-
 # Haxelib & HXPKG
 .haxelib/*
 hmm.json
@@ -27,4 +23,3 @@ dump/*
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
-/content

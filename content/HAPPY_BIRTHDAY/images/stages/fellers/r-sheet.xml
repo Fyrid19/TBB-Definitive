@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="r-sheet.png" width="2179" height="2098">
+	<SubTexture name="funny0000" x="1" y="1618" width="312" height="392" frameX="-0" frameY="-18" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0001" x="1" y="1618" width="312" height="392" frameX="-0" frameY="-18" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0002" x="1420" y="500" width="306" height="396" frameX="-3" frameY="-14" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0003" x="1420" y="500" width="306" height="396" frameX="-3" frameY="-14" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0004" x="1619" y="1" width="298" height="406" frameX="-9" frameY="-4" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0005" x="1619" y="1" width="298" height="406" frameX="-9" frameY="-4" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0006" x="1729" y="410" width="295" height="410" frameX="-11" frameY="-0" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0007" x="1729" y="410" width="295" height="410" frameX="-11" frameY="-0" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0008" x="1729" y="410" width="295" height="410" frameX="-11" frameY="-0" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0009" x="1729" y="410" width="295" height="410" frameX="-11" frameY="-0" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0010" x="1729" y="410" width="295" height="410" frameX="-11" frameY="-0" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0011" x="1729" y="410" width="295" height="410" frameX="-11" frameY="-0" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0012" x="1729" y="410" width="295" height="410" frameX="-11" frameY="-0" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="funny0013" x="1729" y="410" width="295" height="410" frameX="-11" frameY="-0" frameWidth="312" frameHeight="410"/>
+	<SubTexture name="idle0000" x="1" y="627" width="509" height="486" frameX="-254" frameY="-277" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idle0001" x="1" y="627" width="509" height="486" frameX="-254" frameY="-277" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idle0002" x="513" y="620" width="503" height="489" frameX="-261" frameY="-274" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idle0003" x="513" y="620" width="503" height="489" frameX="-261" frameY="-274" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idle0004" x="1" y="1116" width="487" height="499" frameX="-274" frameY="-264" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idle0005" x="1" y="1116" width="487" height="499" frameX="-274" frameY="-264" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idle0006" x="918" y="1112" width="484" height="501" frameX="-276" frameY="-262" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idle0007" x="918" y="1112" width="484" height="501" frameX="-276" frameY="-262" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idle0008" x="918" y="1112" width="484" height="501" frameX="-276" frameY="-262" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idle0009" x="918" y="1112" width="484" height="501" frameX="-276" frameY="-262" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idle0010" x="918" y="1112" width="484" height="501" frameX="-276" frameY="-262" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idle0011" x="918" y="1112" width="484" height="501" frameX="-276" frameY="-262" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idlePeak0000" x="811" y="1" width="404" height="608" frameX="-309" frameY="-216" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idlePeak0001" x="811" y="1" width="404" height="608" frameX="-309" frameY="-216" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idlePeak0002" x="513" y="1112" width="402" height="610" frameX="-310" frameY="-212" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idlePeak0003" x="513" y="1112" width="402" height="610" frameX="-310" frameY="-212" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idlePeak0004" x="406" y="1" width="402" height="616" frameX="-310" frameY="-208" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idlePeak0005" x="406" y="1" width="402" height="616" frameX="-310" frameY="-208" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idlePeak0006" x="1" y="1" width="402" height="623" frameX="-310" frameY="-206" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idlePeak0007" x="1" y="1" width="402" height="623" frameX="-310" frameY="-206" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idlePeak0008" x="1" y="1" width="402" height="623" frameX="-310" frameY="-206" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idlePeak0009" x="1" y="1" width="402" height="623" frameX="-310" frameY="-206" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idlePeak0010" x="1" y="1" width="402" height="623" frameX="-310" frameY="-206" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idlePeak0011" x="1" y="1" width="402" height="623" frameX="-310" frameY="-206" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="idleR2d0000" x="1858" y="1544" width="320" height="353" frameX="-0" frameY="-8" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0001" x="1858" y="1544" width="320" height="353" frameX="-0" frameY="-8" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0002" x="1806" y="1186" width="320" height="355" frameX="-0" frameY="-6" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0003" x="1806" y="1186" width="320" height="355" frameX="-0" frameY="-6" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0004" x="1806" y="823" width="319" height="360" frameX="-0" frameY="-1" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0005" x="1806" y="823" width="319" height="360" frameX="-0" frameY="-1" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0006" x="316" y="1725" width="319" height="362" frameX="-0" frameY="-0" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0007" x="316" y="1725" width="319" height="362" frameX="-0" frameY="-0" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0008" x="316" y="1725" width="319" height="362" frameX="-0" frameY="-0" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0009" x="316" y="1725" width="319" height="362" frameX="-0" frameY="-0" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0010" x="316" y="1725" width="319" height="362" frameX="-0" frameY="-0" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0011" x="316" y="1725" width="319" height="362" frameX="-0" frameY="-0" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0012" x="316" y="1725" width="319" height="362" frameX="-0" frameY="-0" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="idleR2d0013" x="316" y="1725" width="319" height="362" frameX="-0" frameY="-0" frameWidth="320" frameHeight="362"/>
+	<SubTexture name="what0000" x="1457" y="1608" width="398" height="489" frameX="-302" frameY="-274" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="what0001" x="1457" y="1608" width="398" height="489" frameX="-302" frameY="-274" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="what0002" x="1405" y="1111" width="398" height="494" frameX="-302" frameY="-271" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="what0003" x="1405" y="1111" width="398" height="494" frameX="-302" frameY="-271" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="what0004" x="1019" y="612" width="398" height="496" frameX="-302" frameY="-266" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="what0005" x="1019" y="612" width="398" height="496" frameX="-302" frameY="-266" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="what0006" x="1218" y="1" width="398" height="496" frameX="-302" frameY="-265" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="what0007" x="1218" y="1" width="398" height="496" frameX="-302" frameY="-265" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="what0008" x="1218" y="1" width="398" height="496" frameX="-302" frameY="-265" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="what0009" x="1218" y="1" width="398" height="496" frameX="-302" frameY="-265" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="what0010" x="1218" y="1" width="398" height="496" frameX="-302" frameY="-265" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="what0011" x="1218" y="1" width="398" height="496" frameX="-302" frameY="-265" frameWidth="1000" frameHeight="1000"/>
+	<SubTexture name="r-dead" x="918" y="1616" width="536" height="368" frameX="-301" frameY="-346" frameWidth="1000" frameHeight="1000"/>
+</TextureAtlas>
