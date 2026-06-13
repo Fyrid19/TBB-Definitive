@@ -24,7 +24,7 @@ function onStartCountdown()
 function onUpdatePost(elapsed:Float)
 {
 	var curTime:Float = Math.max(0, Conductor.songPosition - ClientPrefs.noteOffset);
-	var timerEndOffset:Float = 5000; // i hate flixel
+	var timerEndOffset:Float = 6000; // i hate flixel
 	var timerAmount:Float = FlxMath.remapToRange(FlxMath.bound(curTime, 0, audio.songLength + timerEndOffset), 0, audio.songLength + timerEndOffset, 0, 1);
 	if (timerAmount >= 0.96) timerAmount = 1; // i hate flixel 2
 	timer.amount = timerAmount;
