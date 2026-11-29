@@ -7,7 +7,7 @@ var timer:FlxPieDial;
 
 function onStartCountdown()
 {
-	WindowUtil.setTitle("Tom's Birthday Bash - Definitive Edition || " + PlayState.SONG.song);
+	WindowUtil.setTitle("Tom's Birthday Bash - Definitive Edition - " + PlayState.SONG.song);
 	
 	timerBG = new FlxSprite().loadGraphic(Paths.image('UI/placeholder-timer'));
 	timerBG.screenCenter(1);
